@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/luct-reporting-system/static/css/main.de86f96d.css",
+    "main.js": "/luct-reporting-system/static/js/main.ac6556d9.js",
+    "static/js/488.0eb99cac.chunk.js": "/luct-reporting-system/static/js/488.0eb99cac.chunk.js",
+    "index.html": "/luct-reporting-system/index.html",
+    "main.de86f96d.css.map": "/luct-reporting-system/static/css/main.de86f96d.css.map",
+    "main.ac6556d9.js.map": "/luct-reporting-system/static/js/main.ac6556d9.js.map",
+    "488.0eb99cac.chunk.js.map": "/luct-reporting-system/static/js/488.0eb99cac.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.de86f96d.css",
+    "static/js/main.ac6556d9.js"
+  ]
+}
